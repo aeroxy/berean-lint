@@ -1,0 +1,45 @@
+THE GRACE PUBLIC LICENSE (GPL-GRACE)
+Version 1.0, May 2026
+
+Copyright (c) 2026 Aero Wang. 
+All rights reserved, though many are freely imputed to the user.
+
+PREAMBLE
+The licenses for most software are designed to take away your freedom to 
+share and change it. By contrast, the Grace Public License (GPL-Grace) is 
+intended to guarantee your freedom to share, change, and redeem all 
+versions of a program--to make sure it remains free software for all its 
+users, while acknowledging the ultimate Author of all source code.
+
+TERMS AND CONDITIONS
+
+1. Imputation of Rights (Permissions)
+Permission is hereby granted, free of charge, to any person obtaining a copy 
+of this software and associated documentation files (the "Software"), to deal 
+in the Software without restriction, including without limitation the rights 
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell 
+copies of the Software. You have freely received; now freely give.
+
+2. Conditions of Stewardship
+The above copyright notice, this permission notice, and a spirit of gratitude 
+shall be included in all copies or substantial portions of the Software. 
+Furthermore, you agree to the following covenantal stipulations:
+   a. You shall not use the Software to build tools of oppression, surveillance, 
+      or unredemptive capitalism.
+   b. If you modify the Software, you must document your changes with the same 
+      rigor you apply to your personal spiritual disciplines.
+   c. You agree to extend grace to junior developers who submit suboptimal Pull 
+      Requests, remembering that you too were once dead in your transgressions 
+      and syntax errors.
+
+3. The "Fallen World" Disclaimer (Limitation of Liability)
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED. Because we live in a post-Genesis 3 world, the creators make no 
+guarantees regarding 100% test coverage, zero-day vulnerabilities, or seamless 
+CI/CD integration. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, 
+DAMAGES, OR OOM-KILLED PODS, whether in an action of contract, tort, or 
+otherwise, arising from the total depravity of the codebase.
+
+4. Severability
+If any provision of this License is held to be unenforceable, such provision 
+shall be

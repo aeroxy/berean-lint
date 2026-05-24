@@ -1,0 +1,18 @@
+{
+  "extends": ["@praxis-configs/orthodox-base"],
+  "rules": {
+    "no-hardcoded-secrets": "error",
+    "require-docstrings": ["warn", { "exclude": ["tests/"] }],
+    "max-cognitive-complexity": ["error", 15],
+    "unequal-yoking": "error",
+    "sabbath-compliance": {
+      "enabled": true,
+      "timezone": "Asia/Singapore",
+      "action": "block-commit"
+    }
+  },
+  "settings": {
+    "grace-threshold": 0.85,
+    "mentorship-required": true
+  }
+}
