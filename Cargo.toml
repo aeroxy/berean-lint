@@ -1,0 +1,10 @@
+[package]
+name = "berean-lint"
+version = "0.1.0"
+edition = "2021"
+description = "Sanctify your syntax. AST-driven spiritual linter."
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+anyhow = "1.0"
+colored = "2.0"
